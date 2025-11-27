@@ -15,5 +15,6 @@ class SimpleIterator:
             raise StopIteration
 
 iterator = SimpleIterator(3)
+
 for num in iterator:
     print(num)

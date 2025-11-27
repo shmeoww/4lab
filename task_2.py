@@ -20,4 +20,3 @@ def greet(name, greeting="Hello"):
 
 add(5, 3)
 greet("Даша")
-greet("Петр", greeting="Привет")

@@ -7,12 +7,12 @@ def infinite_random_generator():
 my_generator = infinite_random_generator()
 
 print("Нажмите Enter для генерации числа")
-print("Введите 'стоп' или 'stop' для выхода")
+print("Введите X для выхода")
 
 while True:
     user_input = input()
 
-    if user_input.lower() in ['стоп', 'stop']:
+    if user_input.lower() in ['x', 'х']:
         print("Генератор остановлен")
         break
 
